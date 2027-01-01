@@ -1,1 +1,1 @@
-
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#dcebea;color:#243b3a}header{text-align:center;background:#245b57;color:white;padding:28px}nav{background:#173f3d;padding:14px;text-align:center}nav a{color:white;margin:0 14px;text-decoration:none}main{max-width:850px;margin:25px auto;padding:0 18px}section,aside{background:white;border:1px solid #b7ceca;padding:20px;margin:18px 0;border-radius:6px}h2{color:#245b57}footer{text-align:center;background:#173f3d;color:white;padding:14px}
